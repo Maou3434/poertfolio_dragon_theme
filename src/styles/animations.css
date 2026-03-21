@@ -134,14 +134,6 @@
   }
 }
 
-@keyframes marqueeScroll {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
-}
 
 /* ── Scroll Reveal Classes ── */
 
@@ -289,9 +281,3 @@
   animation: scrollIndicator 2s ease-in-out infinite;
 }
 
-/* ── Marquee ── */
-.marquee-track {
-  display: flex;
-  animation: marqueeScroll 30s linear infinite;
-  width: max-content;
-}
