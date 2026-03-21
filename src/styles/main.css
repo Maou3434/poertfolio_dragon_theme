@@ -331,6 +331,108 @@
   opacity: 0.7;
 }
 
+/* ── Engineering Digital Lethality Section ── */
+.lethality-section {
+  position: relative;
+  overflow: hidden;
+  background: #000;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+}
+
+.lethality-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('/scales/dragon_scales_red.jpg');
+  background-size: cover;
+  background-position: center;
+  filter: grayscale(1) contrast(1.5) brightness(0.3);
+  opacity: 0.6;
+  z-index: 1;
+}
+
+.lethality-section::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(234, 7, 3, 0.08) 0%, transparent 100%);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.lethality-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 3;
+}
+
+.lethality-content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+  align-items: end;
+}
+
+@media (min-width: 1024px) {
+  .lethality-content {
+    grid-template-columns: 1.51fr 1fr;
+    gap: var(--space-12);
+  }
+}
+
+.void-label {
+  font-family: var(--font-label);
+  font-size: var(--label-sm);
+  color: var(--on-surface-variant);
+  letter-spacing: 0.25em;
+  padding-left: var(--space-4);
+  margin-bottom: var(--space-4);
+  border-left: 2px solid var(--primary-dim);
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.lethality-title {
+  font-family: var(--font-headline);
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  line-height: 0.95;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #fff;
+  margin: 0;
+}
+
+.text-gradient-red {
+  background: linear-gradient(to right, #ff3333, #aa0000);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  filter: drop-shadow(0 0 15px rgba(234, 7, 3, 0.4));
+}
+
+.lethality-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.lethality-text {
+  font-family: var(--font-body);
+  font-size: var(--body-lg);
+  color: var(--on-surface-variant);
+  line-height: 1.6;
+  max-width: 520px;
+  margin: 0;
+  opacity: 0.85;
+  font-style: italic;
+  font-weight: 300;
+}
+
+/* ── The Vault Section ── */
 .project-card:hover .project-card__image {
   filter: grayscale(0);
   opacity: 1;
