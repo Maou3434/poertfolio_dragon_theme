@@ -43,6 +43,11 @@ button {
 }
 
 /* ── Container & Utility ── */
+.text-outline {
+  -webkit-text-stroke: 1px var(--primary-dim);
+  color: transparent;
+}
+
 .container {
   max-width: 80rem;
   margin: 0 auto;

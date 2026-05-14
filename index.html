@@ -1,20 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ABIMANYU | Software Engineer &amp; AI/ML Portfolio</title>
-  <meta name="description" content="Abimanyu Jayaganesh — Computer Science engineer specializing in AI/ML systems, full-stack development, and IoT platforms. Building scalable systems with measurable impact." />
+  <meta name="description"
+    content="Abimanyu Jayaganesh — Computer Science engineer specializing in AI/ML systems, full-stack development, and IoT platforms. Building scalable systems with measurable impact." />
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Manrope:wght@200;300;400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+    rel="stylesheet" />
 
   <!-- App -->
   <script type="module" src="/src/main.js"></script>
 </head>
+
 <body>
 
   <!-- ════════════════════════════════════════
@@ -48,11 +54,8 @@
     <!-- Background -->
     <div class="hero__bg">
       <div class="hero__bg-gradient dragon-gradient" style="z-index:1;"></div>
-      <img
-        class="hero__bg-img"
-        alt="Massive painterly red dragon profile emerging from obsidian smoke"
-        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcwwSVN5o9wnL-jaXi93RgQZn3lLo35hXKgxYnfQIow4gbV7vPBRI-iQ-McSoVpdaylFIqPMcNLdAHf2MiB5up3Ue36610T5MWkKXRUY8AmT11BbCaUk9082WgU4IF3mmcvYRDLsXsfoRFCao6z8ih2MlytptCGSzle2joUaw1WlssJLudU6VgT9OCjS-Eo9n57Y_SEV7eLaTRTwvuWxaNvtgwBiGOGqhmyR8e__a4UWU578pAHQMx2HvtZWW7-92fnARULkSRwWY"
-      />
+      <img class="hero__bg-img" alt="Massive painterly red dragon profile emerging from obsidian smoke"
+        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcwwSVN5o9wnL-jaXi93RgQZn3lLo35hXKgxYnfQIow4gbV7vPBRI-iQ-McSoVpdaylFIqPMcNLdAHf2MiB5up3Ue36610T5MWkKXRUY8AmT11BbCaUk9082WgU4IF3mmcvYRDLsXsfoRFCao6z8ih2MlytptCGSzle2joUaw1WlssJLudU6VgT9OCjS-Eo9n57Y_SEV7eLaTRTwvuWxaNvtgwBiGOGqhmyR8e__a4UWU578pAHQMx2HvtZWW7-92fnARULkSRwWY" />
       <div class="hero__bg-smoke smoke-overlay" style="z-index:2;"></div>
       <canvas class="hero__particle-canvas" id="hero-particles"></canvas>
     </div>
@@ -73,7 +76,8 @@
 
       <!-- Subtitle -->
       <p class="hero__subtitle animate-hero-sub">
-        Computer Science engineer building scalable full-stack systems, intelligent AI/ML pipelines, and IoT platforms with measurable real-world impact.
+        Computer Science engineer building scalable full-stack systems, intelligent AI/ML pipelines, and IoT platforms
+        with measurable real-world impact.
       </p>
 
       <!-- CTAs -->
@@ -105,7 +109,8 @@
         </div>
         <div class="lethality-right reveal">
           <p class="lethality-text">
-            Forging advanced architectures where high-performance engineering meets cinematic precision. We don't just build systems; we architect monoliths that endure the digital onslaught.
+            Forging advanced architectures where high-performance engineering meets cinematic precision. We don't just
+            build systems; we architect monoliths that endure the digital onslaught.
           </p>
         </div>
       </div>
@@ -115,135 +120,187 @@
   <!-- ════════════════════════════════════════
        PROJECTS SECTION (The Vault)
        ════════════════════════════════════════ -->
-  <section class="projects section-padding bg-surface" id="projects">
+  <section class="projects section-padding" id="projects">
     <div class="container">
       <!-- Header -->
-      <div class="projects__header reveal">
-        <div class="projects__badge">
-          <span class="text-label">Selected Works</span>
+      <div class="vault-header reveal">
+        <div class="vault-header__left">
+          <p class="text-label text-primary mb-4" style="letter-spacing: 0.4em;">Artifact Repository</p>
+          <h2 class="text-display-lg text-white">
+            THE <span class="text-outline">VAULT</span><br>
+            ARCHIVE
+          </h2>
         </div>
-        <h2 class="text-display-md text-white">THE <span class="text-primary-dim">VAULT</span></h2>
-        <p class="text-body" style="max-width:36rem; margin:var(--space-4) auto 0;">
-          A curated anthology of engineering projects — from AI/ML systems and data pipelines to IoT platforms and computer vision. Each forged with precision.
-        </p>
+        <div class="vault-header__right">
+          <div class="vault-header__line"></div>
+          <p class="text-body text-lg">
+            A curated collection of digital architecture, pipeline infrastructure, and psychological experiments.
+            Constructed by Abimanyu Jayaganesh.
+          </p>
+        </div>
       </div>
 
-      <!-- Asymmetric Project Grid -->
-      <div class="projects__grid">
-        <!-- Card 1: Wardrobe & Color Gamut -->
-        <div class="project-card project-card--large reveal">
-          <div class="project-card__image-wrap">
-            <img class="project-card__image" alt="Computer vision color analysis system"
+      <!-- Cinematic Gallery -->
+      <div class="projects__gallery">
+        <!-- Project 1 -->
+        <article class="project-article reveal">
+          <div class="project-article__image-wrap">
+            <img class="project-article__image" alt="Intelligent wardrobe matching system"
               src="https://lh3.googleusercontent.com/aida-public/AB6AXuAc_sdbZvUcq0TzQabL8nM8gMpxrSSg47hbkwjivoqqeI6eO6uXz3H4PiZRSAKgIS6rF6PFVtzUwnc-rJDrIoTra3O_Lp9ImoCNU_GpUkoJRoAwh1iCb-NnbnhW6L4NZReq07qggyTy-g3R14pLCfYDw8U5DyGPOR-SAmGyBsclvun7tTjdI5eIUWeeIB0rUMTeGSvaV4DNRlzMDdarn1xcGoF8f43yRxwjzvRHWtfvm7r6dJanztc_jHwCvuzKdFE1t09Tsv7EZas" />
           </div>
-          <div class="project-card__overlay"></div>
-          <div class="project-card__content">
-            <div class="project-card__label-row">
-              <span class="project-card__label-line"></span>
-              <span class="text-label">Patent Filed · CV</span>
+          <div class="project-article__content">
+            <span class="project-article__tag">Case Study 01 / Fashion AI</span>
+            <h3 class="text-display-sm text-white mb-6">Wardrobe & Color Match</h3>
+            <div class="glass-panel">
+              <p class="text-body mb-8">
+                A computational approach to aesthetic harmony. Synchronizing chromatic palettes with environmental
+                lighting through machine learning pipelines.
+              </p>
+              <a href="#" class="project-article__label">
+                View Protocol <span class="material-symbols-outlined" style="font-size: 1rem;">arrow_forward</span>
+              </a>
             </div>
-            <h3 class="project-card__title">Wardrobe & Gamut Match</h3>
-            <p class="project-card__desc">Intelligent outfit-matching using computer vision and perceptual color modeling to improve accessibility for CVD users.</p>
           </div>
-          <span class="project-card__arrow material-symbols-outlined">north_east</span>
-          <div class="project-card__bloom"></div>
-        </div>
+        </article>
 
-        <!-- Card 2: Emotional Dependency -->
-        <div class="project-card project-card--side reveal stagger-1">
-          <div class="project-card__image-wrap">
-            <img class="project-card__image" alt="AI neural network visualization"
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbEWCTd6y5OMe4CUKqvNKr0UUmlnYZbLbuJ6qtWaZgg_iyctSnkxEajvrmmDHxOuQ2w-c3EqFRP1K-uWXm-YfkPI46wSEdX26WY4ZuJ5OF28uJE8ut7Q15DZ-DAn77PxJINm1FCqp8Dc-ZU7IhegOjlI1r3AE3gdbL7pZFkXnxfuKuV0ndsZoQZ02gl02dJwyNl70_K84Yzg4Av5qUHFQXAkbd23PDFYA5WSArcC71pR7erTmvkmcedYT-GVsGp1cd09HucYMe4zQ" />
-          </div>
-          <div class="project-card__overlay"></div>
-          <div class="project-card__content">
-            <div class="project-card__label-row">
-              <span class="project-card__label-line"></span>
-              <span class="text-label">AI/ML · Transformers</span>
-            </div>
-            <h3 class="project-card__title">Emotional Dependency</h3>
-            <p class="project-card__desc">Embedding-regression pipeline quantifying emotional reliance in LLM prompts. R² ≈ 0.81 on 4000+ samples.</p>
-          </div>
-          <div class="project-card__bloom"></div>
-        </div>
-
-        <!-- Card 3: RetailSink Pipeline -->
-        <div class="project-card project-card--wide reveal stagger-2">
-          <div class="project-card__image-wrap">
-            <img class="project-card__image" alt="Data pipeline architecture"
+        <!-- Project 2 -->
+        <article class="project-article project-article--reverse reveal">
+          <div class="project-article__image-wrap">
+            <img class="project-article__image" alt="Industrial data pipeline infrastructure"
               src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtD488Snh6rRqP7O4uZSSRrhSff5vnyr-szVy-qEWgtity_2JKM1_1OCy8gDKyU2DEUZ7gpMrLdPzxejwWdS5wNMlbErfm_R9U96hdRkrBEbh2mm8wqJo4C2Kc2s2vEmhYrC1JwuvW2eWSvQDPYqZxyR50Ys9ET1j57NckaRCMVZZRRUS63uuIXnIzljPrq8mJ5mTAl1qTewLTwOv0VIpW32OSYkqHjgFDZcrqgksVTPtzC4lCB_VnJje480O-fDf8hPmSq0kUkww" />
           </div>
-          <div class="project-card__overlay"></div>
-          <div class="project-card__content">
-            <div class="project-card__label-row">
-              <span class="project-card__label-line"></span>
-              <span class="text-label">DuckDB · Delta Lake</span>
+          <div class="project-article__content">
+            <span class="project-article__tag">Infrastructure 02 / Distribution</span>
+            <h3 class="text-display-sm text-white mb-6">RetailSink Pipeline</h3>
+            <div class="glass-panel">
+              <p class="text-body mb-8">
+                Architecting high-throughput data streams for global logistics. Optimizing the bridge between consumer
+                demand and supply-side automation.
+              </p>
+              <a href="#" class="project-article__label" style="flex-direction: row-reverse;">
+                Access Link <span class="material-symbols-outlined" style="font-size: 1rem;">arrow_back</span>
+              </a>
             </div>
-            <h3 class="project-card__title">RetailSink Pipeline</h3>
-            <p class="project-card__desc">End-to-end Medallion architecture with SCD Type 2 tracking and real-time React dashboard.</p>
           </div>
-          <div class="project-card__bloom"></div>
-        </div>
+        </article>
 
-        <!-- Card 4: Global Datacenter -->
-        <div class="project-card project-card--visual reveal stagger-3">
-          <div class="project-card__image-wrap">
-            <img class="project-card__image" alt="Geospatial ML mapping"
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3MdDqXzf058uPgG0dOhCXcIvTyebfTF34YvEflMkyL-H-CB5KZEWIBt_PrTwzqFZhRlF0-GW5veEQE79wmqY78cKV5a71mtuGhFdC9UGIHOanUC-GOCSI3nwFzBQAUFLsmCk5Wfn28GK8NdoORa75KT2dwcG6Gl1ullNrsbfglNCeCDnZjRjSN5h9E6aPH2xPs1Mj245rbbApC8ymcyeUUXab31bDsG9bHgRruYMHmvhPo_XhSu60RD0AUQgXMdEGxv_j72MUz8" />
+        <!-- Project 3 -->
+        <article class="project-article reveal">
+          <div class="project-article__image-wrap">
+            <img class="project-article__image" alt="Neural network emotional analysis visualization"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbEWCTd6y5OMe4CUKqvNKr0UUmlnYZbLbuJ6qtWaZgg_iyctSnkxEajvrmmDHxOuQ2w-c3EqFRP1K-uWXm-YfkPI46wSEdX26WY4ZuJ5OF28uJE8ut7Q15DZ-DAn77PxJINm1FCqp8Dc-ZU7IhegOjlI1r3AE3gdbL7pZFkXnxfuKuV0ndsZoQZ02gl02dJwyNl70_K84Yzg4Av5qUHFQXAkbd23PDFYA5WSArcC71pR7erTmvkmcedYT-GVsGp1cd09HucYMe4zQ" />
           </div>
-          <div class="project-card__overlay"></div>
-          <div class="project-card__content">
-            <div class="project-card__label-row">
-              <span class="project-card__label-line"></span>
-              <span class="text-label">Geospatial ML</span>
+          <div class="project-article__content">
+            <span class="project-article__tag">Experiment 03 / Psychology</span>
+            <h3 class="text-display-sm text-white mb-6">Emotional Dependency</h3>
+            <div class="glass-panel">
+              <p class="text-body mb-8">
+                A deep dive into the algorithmic replication of human connectivity. Analyzing the feedback loops of
+                digital validation and social architecture.
+              </p>
+              <a href="#" class="project-article__label">
+                Open Dossier <span class="material-symbols-outlined" style="font-size: 1rem;">arrow_forward</span>
+              </a>
             </div>
-            <h3 class="project-card__title">Datacenter Heatmap</h3>
-            <p class="project-card__desc">GPU-accelerated regression model mapping global suitability using climate, solar, and population datasets.</p>
           </div>
-          <div class="project-card__glow"></div>
-          <div class="project-card__bloom"></div>
-        </div>
+        </article>
       </div>
 
-      <!-- Additional Projects List -->
-      <div class="reveal" style="margin-top: var(--space-20); max-width: 80rem; margin-inline: auto;">
-        <div class="section-heading">
-          <h3 class="text-headline">ADDITIONAL PROJECTS</h3>
-          <div class="section-heading__line"></div>
+      <!-- System Metrics -->
+      <section class="metrics-section reveal">
+        <h3 class="metrics-title text-headline text-white">System Metrics</h3>
+        <div class="metrics-grid">
+          <div class="metric-card metric-card--large">
+            <span class="material-symbols-outlined metric-card__icon">terminal</span>
+            <div>
+              <div class="metric-card__value text-white">124</div>
+              <div class="metric-card__label">Deployments Executed</div>
+            </div>
+          </div>
+          <div class="metric-card metric-card--accent">
+            <span class="material-symbols-outlined metric-card__icon">bolt</span>
+            <div>
+              <div class="metric-card__value">99.9%</div>
+              <div class="metric-card__label">Uptime Reliability</div>
+            </div>
+          </div>
+          <div class="metric-card">
+            <span class="material-symbols-outlined metric-card__icon">token</span>
+            <div>
+              <div class="metric-card__value text-white">12</div>
+              <div class="metric-card__label">Proprietary Stacks</div>
+            </div>
+          </div>
+          <div class="metric-card metric-card--quote">
+            <p class="metric-card__quote-text">"The code is the law. The design is the vessel. The vault is eternal."
+            </p>
+          </div>
+          <div class="metric-card metric-card--wide">
+            <div class="mainframe-status">
+              <div class="mainframe-status__bar-wrap">
+                <p class="text-label text-primary mb-2" style="font-size: 0.7rem;">Active Signal</p>
+                <div class="mainframe-status__bar">
+                  <div class="mainframe-status__progress"></div>
+                </div>
+              </div>
+              <div style="text-align: right;">
+                <p class="font-headline font-bold text-white uppercase" style="font-size: 1.1rem;">Drakonis-Mainframe
+                </p>
+                <p class="text-label" style="font-size: 0.6rem; opacity: 0.4;">Status: Operational</p>
+              </div>
+            </div>
+          </div>
         </div>
-        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: var(--space-6);">
+      </section>
+
+      <!-- Secondary Projects (Dossier Entries) -->
+      <section class="secondary-projects reveal">
+        <h3 class="text-headline text-white mb-12">Engineering Dossiers</h3>
+        <div class="dossier-grid">
+          <!-- Datacenter Heatmap (formerly a main card) -->
+          <article class="dossier-card reveal stagger-1">
+            <span class="dossier-card__tag">Geospatial ML</span>
+            <h4 class="dossier-card__title">Datacenter Heatmap</h4>
+            <p class="dossier-card__desc">GPU-accelerated regression model mapping global suitability using climate,
+              solar, and population datasets.</p>
+          </article>
           <!-- Semantic Alignment -->
-          <div class="bento-card bento-card--info reveal stagger-1">
-            <span class="text-label" style="display:block; margin-bottom:0.5rem;">PyTorch · NLP</span>
-            <h4 class="font-headline text-white" style="font-size:1.1rem; font-weight:700; margin-bottom:0.8rem;">Multilingual Embeddings</h4>
-            <p class="text-body" style="font-size: var(--body-sm);">Semantic alignment evaluation for 22 Indic languages using LaBSE, XLM-R, and MuRIL.</p>
-          </div>
+          <article class="dossier-card reveal stagger-2">
+            <span class="dossier-card__tag">PyTorch · NLP</span>
+            <h4 class="dossier-card__title">Multilingual Embeddings</h4>
+            <p class="dossier-card__desc">Semantic alignment evaluation for 22 Indic languages using LaBSE, XLM-R, and
+              MuRIL.</p>
+          </article>
           <!-- Frame Order -->
-          <div class="bento-card bento-card--info reveal stagger-2">
-            <span class="text-label" style="display:block; margin-bottom:0.5rem;">OpenCV · PyTorch</span>
-            <h4 class="font-headline text-white" style="font-size:1.1rem; font-weight:700; margin-bottom:0.8rem;">Frame Order Restoration</h4>
-            <p class="text-body" style="font-size: var(--body-sm);">Video reconstruction using TSP algorithms with >99% similarity accuracy and GPU parallel extraction.</p>
-          </div>
+          <article class="dossier-card reveal stagger-3">
+            <span class="dossier-card__tag">OpenCV · PyTorch</span>
+            <h4 class="dossier-card__title">Frame Order Restoration</h4>
+            <p class="dossier-card__desc">Video reconstruction using TSP algorithms with >99% similarity accuracy and
+              GPU parallel extraction.</p>
+          </article>
           <!-- Privacy-First Smart Home -->
-          <div class="bento-card bento-card--info reveal stagger-3">
-            <span class="text-label" style="display:block; margin-bottom:0.5rem;">Edge AI · SLM</span>
-            <h4 class="font-headline text-white" style="font-size:1.1rem; font-weight:700; margin-bottom:0.8rem;">Privacy Smart Home</h4>
-            <p class="text-body" style="font-size: var(--body-sm);">Hybrid edge-cloud architecture with local Small Language Model (SLM) and selective cloud fallback.</p>
-          </div>
+          <article class="dossier-card reveal stagger-4">
+            <span class="dossier-card__tag">Edge AI · SLM</span>
+            <h4 class="dossier-card__title">Privacy Smart Home</h4>
+            <p class="dossier-card__desc">Hybrid edge-cloud architecture with local Small Language Model (SLM) and
+              selective cloud fallback.</p>
+          </article>
           <!-- RFID Access -->
-          <div class="bento-card bento-card--info reveal stagger-4">
-            <span class="text-label" style="display:block; margin-bottom:0.5rem;">ESP32 · IoT</span>
-            <h4 class="font-headline text-white" style="font-size:1.1rem; font-weight:700; margin-bottom:0.8rem;">RFID Access Control</h4>
-            <p class="text-body" style="font-size: var(--body-sm);">Authentication system with EEPROM credential storage and Google Sheets cloud logging.</p>
-          </div>
+          <article class="dossier-card reveal stagger-5">
+            <span class="dossier-card__tag">ESP32 · IoT</span>
+            <h4 class="dossier-card__title">RFID Access Control</h4>
+            <p class="dossier-card__desc">Authentication system with EEPROM credential storage and Google Sheets cloud
+              logging.</p>
+          </article>
           <!-- WhatsApp Analyzer -->
-          <div class="bento-card bento-card--info reveal stagger-5">
-            <span class="text-label" style="display:block; margin-bottom:0.5rem;">JavaScript</span>
-            <h4 class="font-headline text-white" style="font-size:1.1rem; font-weight:700; margin-bottom:0.8rem;">WhatsApp Chat Analyzer</h4>
-            <p class="text-body" style="font-size: var(--body-sm);">Processed 100k+ messages in under 1s with trend analytics and emoji frequency tracking.</p>
-          </div>
+          <article class="dossier-card reveal stagger-6">
+            <span class="dossier-card__tag">JavaScript</span>
+            <h4 class="dossier-card__title">WhatsApp Chat Analyzer</h4>
+            <p class="dossier-card__desc">Processed 100k+ messages in under 1s with trend analytics and emoji frequency
+              tracking.</p>
+          </article>
         </div>
-      </div>
+      </section>
     </div>
   </section>
 
@@ -260,7 +317,8 @@
       </div>
       <h2 class="text-display-md legacy__title reveal">THE LEGACY</h2>
       <p class="text-body legacy__subtitle reveal stagger-1" style="margin-bottom: var(--space-32);">
-        Professional experience and credentials forged in the field. A testament to technical depth and the drive for engineering excellence.
+        Professional experience and credentials forged in the field. A testament to technical depth and the drive for
+        engineering excellence.
       </p>
 
       <!-- ── Experience ── -->
@@ -278,7 +336,8 @@
             </div>
             <h4 class="achievement-card__title">Software Engineering Intern</h4>
             <p class="achievement-card__desc">
-              Engineered a full-stack learning platform with Spring Boot. Managed dual-DB sync and Grade-A SonarQube code quality across 1.6k+ LOC.
+              Engineered a full-stack learning platform with Spring Boot. Managed dual-DB sync and Grade-A SonarQube
+              code quality across 1.6k+ LOC.
             </p>
             <span class="achievement-card__rank">VVDN Technologies · Pollachi, TN</span>
           </div>
@@ -290,7 +349,8 @@
             </div>
             <h4 class="achievement-card__title">IoT Development Intern</h4>
             <p class="achievement-card__desc">
-              Built unified IoT monitoring platform on AWS EC2. Integrated MQTT for real-time device communication and 10× faster visualization.
+              Built unified IoT monitoring platform on AWS EC2. Integrated MQTT for real-time device communication and
+              10× faster visualization.
             </p>
             <span class="achievement-card__rank">IMIK Technologies · Coimbatore, TN</span>
           </div>
@@ -302,7 +362,8 @@
             </div>
             <h4 class="achievement-card__title">Public Relations & Media Head</h4>
             <p class="achievement-card__desc">
-              Led sponsorship acquisition and PR campaigns reaching 1500+ students. Coordinated large-scale cultural events with 200+ participants.
+              Led sponsorship acquisition and PR campaigns reaching 1500+ students. Coordinated large-scale cultural
+              events with 200+ participants.
             </p>
             <span class="achievement-card__rank">Otaku Club VIT · Vellore, TN</span>
           </div>
@@ -316,7 +377,8 @@
           <div class="certifications__header reveal">
             <div>
               <h3 class="text-headline" style="margin-bottom: var(--space-4);">CREDENTIALS</h3>
-              <p class="text-body" style="font-size: var(--body-sm);">Technical validation and recognition from the highest echelons.</p>
+              <p class="text-body" style="font-size: var(--body-sm);">Technical validation and recognition from the
+                highest echelons.</p>
             </div>
           </div>
           <div class="certifications__list">
@@ -380,31 +442,47 @@
       <div class="hobbies__grid">
         <div class="hobby-card reveal stagger-1">
           <div class="hobby-card__image-wrap">
-            <img class="hobby-card__image" alt="Reading" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvpdWVniIdsIsaTpjr39itJSYQQV5akpajYhE6ml0KCEDlKo5CoL4_1TEO-SuJw9Z4h-rYqfBMZcU4uaWjkh6f8BKAjc8OlmW7xPFRIOdHt-J6jr3waEoybWIIm7aaqyoyhh8ZIDFbVfI55XeKZ1w4GSchQW1oGaxrvcVefmuSFl03P_-IJta4nFMhA0sRbSFTMrIjtoWAeY7h6EJWDM8-hh6ZOmVom2Sdbpzv3S5qRrj3uq8Io2E6dR8sq2r-3CaS6stoupI0WT8" />
+            <img class="hobby-card__image" alt="Reading"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvpdWVniIdsIsaTpjr39itJSYQQV5akpajYhE6ml0KCEDlKo5CoL4_1TEO-SuJw9Z4h-rYqfBMZcU4uaWjkh6f8BKAjc8OlmW7xPFRIOdHt-J6jr3waEoybWIIm7aaqyoyhh8ZIDFbVfI55XeKZ1w4GSchQW1oGaxrvcVefmuSFl03P_-IJta4nFMhA0sRbSFTMrIjtoWAeY7h6EJWDM8-hh6ZOmVom2Sdbpzv3S5qRrj3uq8Io2E6dR8sq2r-3CaS6stoupI0WT8" />
             <div class="hobby-card__fade"></div>
           </div>
-          <div><h4 class="hobby-card__title">Reading</h4><p class="hobby-card__desc">Sharpening engineering insight and creative thinking through literature.</p></div>
+          <div>
+            <h4 class="hobby-card__title">Reading</h4>
+            <p class="hobby-card__desc">Sharpening engineering insight and creative thinking through literature.</p>
+          </div>
         </div>
         <div class="hobby-card reveal stagger-2">
           <div class="hobby-card__image-wrap">
-            <img class="hobby-card__image" alt="Swimming" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuUjf_sbALJ-DgX7Mh7mnqy27jOgY6v6V2O93-Q3W-rvX2AYElj6H9pDTH8ZY3dmQXeGpSLWvLScozOq5bW0Mx6YbYNNH-dCN2HYvVTnj_YnTr9AEbAmIR9Z9e9ic8FMLwtmSOYnyaI-tbWRxtVbWHgBO85rAILqDFUkKu15rgJY8s3UNh8n3NZxTAXF2tXMWuEsCDp00YV0Oo-q60XdjcIHz7sBTjJ1Ir9doS4x4JXKm8LJhXYeYAlW5flE_FvpbwhS6m_YucILc" />
+            <img class="hobby-card__image" alt="Swimming"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuUjf_sbALJ-DgX7Mh7mnqy27jOgY6v6V2O93-Q3W-rvX2AYElj6H9pDTH8ZY3dmQXeGpSLWvLScozOq5bW0Mx6YbYNNH-dCN2HYvVTnj_YnTr9AEbAmIR9Z9e9ic8FMLwtmSOYnyaI-tbWRxtVbWHgBO85rAILqDFUkKu15rgJY8s3UNh8n3NZxTAXF2tXMWuEsCDp00YV0Oo-q60XdjcIHz7sBTjJ1Ir9doS4x4JXKm8LJhXYeYAlW5flE_FvpbwhS6m_YucILc" />
             <div class="hobby-card__fade"></div>
           </div>
-          <div><h4 class="hobby-card__title">Swimming</h4><p class="hobby-card__desc">Building mental resilience through disciplined lap training.</p></div>
+          <div>
+            <h4 class="hobby-card__title">Swimming</h4>
+            <p class="hobby-card__desc">Building mental resilience through disciplined lap training.</p>
+          </div>
         </div>
         <div class="hobby-card reveal stagger-3">
           <div class="hobby-card__image-wrap">
-            <img class="hobby-card__image" alt="Digital art" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvSakWuO9FgJ426t1bVJLZUZ4TQjkFDz16VRH7izJmeNT6yVC0MYARinBp8l7Ig0ImG2wZZW82PfJNxxgEWz1Tu0tsJn6CBWQ-I-jyZDtj4-VkwcdPqnMPfYwsyuJvcCM09RjialuhuIdOFo8geIxNCGn4bKbs2E6EGgquRex-RHDh74IWGHB3gcHBP7gZ6DnLQr1vWiDcCUXR4i_VirSP9WLGb4x4Uw1F5ZSjc1PHGeyRji20dinBF59JyD8Ge_krXcWSKa0BNg0" />
+            <img class="hobby-card__image" alt="Digital art"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvSakWuO9FgJ426t1bVJLZUZ4TQjkFDz16VRH7izJmeNT6yVC0MYARinBp8l7Ig0ImG2wZZW82PfJNxxgEWz1Tu0tsJn6CBWQ-I-jyZDtj4-VkwcdPqnMPfYwsyuJvcCM09RjialuhuIdOFo8geIxNCGn4bKbs2E6EGgquRex-RHDh74IWGHB3gcHBP7gZ6DnLQr1vWiDcCUXR4i_VirSP9WLGb4x4Uw1F5ZSjc1PHGeyRji20dinBF59JyD8Ge_krXcWSKa0BNg0" />
             <div class="hobby-card__fade"></div>
           </div>
-          <div><h4 class="hobby-card__title">Digital Illustration</h4><p class="hobby-card__desc">Visual storytelling through art — blending precision with expression.</p></div>
+          <div>
+            <h4 class="hobby-card__title">Digital Illustration</h4>
+            <p class="hobby-card__desc">Visual storytelling through art — blending precision with expression.</p>
+          </div>
         </div>
         <div class="hobby-card reveal stagger-4">
           <div class="hobby-card__image-wrap">
-            <img class="hobby-card__image" alt="Editing" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtD488Snh6rRqP7O4uZSSRrhSff5vnyr-szVy-qEWgtity_2JKM1_1OCy8gDKyU2DEUZ7gpMrLdPzxejwWdS5wNMlbErfm_R9U96hdRkrBEbh2mm8wqJo4C2Kc2s2vEmhYrC1JwuvW2eWSvQDPYqZxyR50Ys9ET1j57NckaRCMVZZRRUS63uuIXnIzljPrq8mJ5mTAl1qTewLTwOv0VIpW32OSYkqHjgFDZcrqgksVTPtzC4lCB_VnJje480O-fDf8hPmSq0kUkww" />
+            <img class="hobby-card__image" alt="Editing"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtD488Snh6rRqP7O4uZSSRrhSff5vnyr-szVy-qEWgtity_2JKM1_1OCy8gDKyU2DEUZ7gpMrLdPzxejwWdS5wNMlbErfm_R9U96hdRkrBEbh2mm8wqJo4C2Kc2s2vEmhYrC1JwuvW2eWSvQDPYqZxyR50Ys9ET1j57NckaRCMVZZRRUS63uuIXnIzljPrq8mJ5mTAl1qTewLTwOv0VIpW32OSYkqHjgFDZcrqgksVTPtzC4lCB_VnJje480O-fDf8hPmSq0kUkww" />
             <div class="hobby-card__fade"></div>
           </div>
-          <div><h4 class="hobby-card__title">Proofreading & Editing</h4><p class="hobby-card__desc">Refining technical communications and narrative clarity.</p></div>
+          <div>
+            <h4 class="hobby-card__title">Proofreading & Editing</h4>
+            <p class="hobby-card__desc">Refining technical communications and narrative clarity.</p>
+          </div>
         </div>
       </div>
 
@@ -448,7 +526,8 @@
       </p>
       <div class="cta-section__buttons">
         <a href="mailto:abimanyu.jayaganesh@gmail.com" class="btn-primary">Get in Touch</a>
-        <a href="https://www.linkedin.com/in/abimanyu-jayaganesh-a5830628b/" target="_blank" rel="noopener" class="btn-secondary">View LinkedIn</a>
+        <a href="https://www.linkedin.com/in/abimanyu-jayaganesh-a5830628b/" target="_blank" rel="noopener"
+          class="btn-secondary">View LinkedIn</a>
       </div>
     </div>
   </section>
@@ -462,7 +541,8 @@
       <p class="footer__copyright">© 2025 ABIMANYU JAYAGANESH. FORGED IN CODE.</p>
     </div>
     <div class="footer__links">
-      <a href="https://www.linkedin.com/in/abimanyu-jayaganesh-a5830628b/" target="_blank" rel="noopener" class="footer__link">LinkedIn</a>
+      <a href="https://www.linkedin.com/in/abimanyu-jayaganesh-a5830628b/" target="_blank" rel="noopener"
+        class="footer__link">LinkedIn</a>
       <a href="https://github.com/Maou3434" target="_blank" rel="noopener" class="footer__link">GitHub</a>
       <a href="https://abij.netlify.app/" target="_blank" rel="noopener" class="footer__link">Portfolio</a>
     </div>
@@ -472,4 +552,5 @@
   <div class="noise-overlay"></div>
 
 </body>
+
 </html>
